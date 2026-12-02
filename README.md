@@ -1,4 +1,3 @@
-[Online_Photo_Album_README.md](https://github.com/user-attachments/files/35734724/Online_Photo_Album_README.md)
 # Online Photo Album
 
 ![Java](https://img.shields.io/badge/Java-17+-ED8B00) ![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1) ![Jakarta](https://img.shields.io/badge/Jakarta-Servlets-167D7F) ![Tomcat](https://img.shields.io/badge/Apache%20Tomcat-Web%20Server-F8DC75)
